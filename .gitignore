@@ -1,0 +1,26 @@
+# Python / venv
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large raw dataset (do not push)
+data/raw/
+
+# Reports: keep images/json/csv, ignore markdown and Office docs
+reports/*.md
+reports/*.pptx
+reports/*.docx
+reports/~$*
+
+# Do not push report-generation scripts
+scripts/generate_report_docx.py
+scripts/generate_slides_pptx.py
+
+# README not pushed for now
+README.md
